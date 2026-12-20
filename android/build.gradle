@@ -39,7 +39,7 @@ dependencies {
     implementation files('libs/POSLink_Core_Android_V2.00.13_20260228.jar')
     implementation files('libs/POSLink_Peripheries_Android_Plugin_V2.02.00G_20260228.jar')
     implementation files('libs/PaxLog_1.1.0_20260228.jar')
-    implementation 'com.google.zxing:core:3.5.4'
+    implementation 'com.google.zxing:core:3.6.0'
 
     testImplementation 'junit:junit:4.13.2'
 }
